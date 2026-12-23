@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=620&lines=Building+local-first+Android+apps;Kotlin+%C2%B7+Jetpack+Compose+%C2%B7+Material+3;Your+data+stays+on+your+phone" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=620&lines=Building+local-first+Android+apps;Kotlin+%C2%B7+Jetpack+Compose+%C2%B7+Material+3+Expressive;Your+data+stays+on+your+phone" alt="Typing SVG" />
 
 **25lwww** · 注重隐私，本地优先，数据留在自己设备上。
 

@@ -24,8 +24,8 @@
 
 ## 🌱 Open Source
 
-- **[Shabei](https://github.com/25lwww/Shabei)（MIT）** · **[MonetPicker](https://github.com/25lwww/MonetPicker)（MIT）** · **[jiangxia-hub](https://github.com/25lwww/jiangxia-hub)（Apache-2.0）** · **[HBPU-Hub](https://github.com/25lwww/HBPU-Hub)（Apache-2.0）** 全部公开源码
-- 四个项目都以本地数据为核心：不需要账号，不依赖自建后端
+- **[Shabei](https://github.com/25lwww/Shabei)（MIT）** · **[MonetPicker](https://github.com/25lwww/MonetPicker)（MIT）** · **[jiangxia-hub](https://github.com/25lwww/jiangxia-hub)（Apache-2.0）** · **[HBPU-Hub](https://github.com/25lwww/HBPU-Hub)（Apache-2.0）** · **[ScriptLauncher](https://github.com/25lwww/ScriptLauncher)（MIT）** 全部公开源码
+- 五个项目都以本地数据为核心：不需要账号，不依赖自建后端
 - 欢迎 issue、PR 和功能建议；如果这些工具对你有用，欢迎 Star 支持
 
 ## 🛠 Tech Stack

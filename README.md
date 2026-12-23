@@ -20,11 +20,12 @@
 | [Shabei](https://github.com/25lwww/Shabei) | 闪贝：本地优先的 Android 间隔重复学习应用。FSRS v6 调度 + 错误加权，大模型拆考点与出题，KaTeX 渲染公式 | Kotlin · Jetpack Compose · FSRS v6 · ML Kit |
 | [MonetPicker](https://github.com/25lwww/MonetPicker) | 莫奈取色：离线从图片提取最多 3 个 Material You 强调色，一键复制 `#RRGGBB` | Kotlin · Compose · Material 3 Expressive · MaterialKolor |
 | [jiangxia-hub](https://github.com/25lwww/jiangxia-hub) | 江夏校园通：面向福建江夏学院学生的校园工具，课表、教务导入、校园生活与宿舍热水 | Kotlin · SwiftUI · Jetpack Compose |
+| [HBPU-Hub](https://github.com/25lwww/HBPU-Hub) | 湖理校园通：面向湖北理工学院学生的校园生活聚合工具 | Kotlin · SwiftUI · Jetpack Compose |
 
 ## 🌱 Open Source
 
-- **[Shabei](https://github.com/25lwww/Shabei)（MIT）** · **[MonetPicker](https://github.com/25lwww/MonetPicker)（MIT）** · **[jiangxia-hub](https://github.com/25lwww/jiangxia-hub)（Apache-2.0）** 全部公开源码
-- 三个项目都以本地数据为核心：不需要账号，不依赖自建后端
+- **[Shabei](https://github.com/25lwww/Shabei)（MIT）** · **[MonetPicker](https://github.com/25lwww/MonetPicker)（MIT）** · **[jiangxia-hub](https://github.com/25lwww/jiangxia-hub)（Apache-2.0）** · **[HBPU-Hub](https://github.com/25lwww/HBPU-Hub)（Apache-2.0）** 全部公开源码
+- 四个项目都以本地数据为核心：不需要账号，不依赖自建后端
 - 欢迎 issue、PR 和功能建议；如果这些工具对你有用，欢迎 Star 支持
 
 ## 🛠 Tech Stack
